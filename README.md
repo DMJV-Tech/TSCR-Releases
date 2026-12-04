@@ -1,6 +1,6 @@
 # TSCR – Top Secret Chrono Crypt
 
-**Version 3.0.0.0 — Production Release**
+**Version 3.0.0.3 — Production Release**
 
 **Premium Hybrid Data, Secrets & Identity Security Platform**
 
@@ -16,19 +16,23 @@
 
 **TSCR v3.0.0.0** marks a major step beyond v2.5's *Premium Data & Secrets Protection Tool*: it unifies encryption, secret management, identity and authentication, desktop/mobile workflows, and browser integration as a **Premium Hybrid Data, Secrets & Identity Security Platform**.
 
-The v3.0 production line covers **Windows and Linux (x64/ARM64)** and **Android (ARM64)**. Experimental **macOS Intel/Apple Silicon** builds are being prepared for testing; **iOS is planned**. Distribution and validation progress differ by platform, so consult the [official release assets](https://github.com/DMJV-Tech/TSCR-Releases/releases) for what is actually published.
+The current v3.0.0.3 update adds a dedicated Loyalty Cards area, reorganizes Text and Multi-TSCR, improves QR/barcode display, and updates multilingual resources and Help.
+
+The v3.0 production line covers **Windows and Linux (x64/ARM64)**, **macOS (Intel/Apple Silicon)** and **Android (ARM64/ARMv7)**. **iOS is planned**. Distribution and validation progress differ by platform, so consult the [official release assets](https://github.com/DMJV-Tech/TSCR-Releases/releases) for what is actually published.
 
 The existing licensing, activation, multilingual Help/About, tray/shortcut, offline-first and protected-runtime workflows remain part of TSCR. The new release extends them with a redesigned interface, integrated Authenticator and Browser Link, enhanced Secret Vault and Secret Generator, and improved update and language workflows.
 
 ### What's New Compared with v2.5
 
-- **Genuine desktop/mobile/tablet coverage:** Android ARM64 application, Windows/Linux ARM64 targets, experimental macOS builds and a planned iOS port.
+- **Genuine desktop/mobile/tablet coverage:** Android ARM64/ARMv7 application, Windows/Linux x64 and ARM64, production macOS Intel/Apple Silicon builds and a planned iOS port.
 - **Modern interface:** refreshed visual design, **Home** as the primary navigation hub, touch-friendly layouts, **zoom** support, and updated Help/About.
 - **Authenticator & identity:** integrated TOTP/HOTP, Passkeys/FIDO2/WebAuthn, LOCAL/Direct and supported HYBRID workflows; companion authentication across supported mobile/desktop environments and Windows Native FIDO integration.
 - **TSCR Browser Link:** Chrome, Edge and Firefox extensions for approved login, TOTP, Passkey, payment-card and Secret Generator workflows.
-- **Secret Vault:** updated interface and practical **Loyalty Cards** with QR/barcode display, alongside improved Vault/Authenticator integration.
+- **Secret Vault:** updated interface and improved Vault/Authenticator integration.
+- **Loyalty Cards:** dedicated Home tile and tab, shared Secret Vault storage, categories, favorites, search, and QR/barcode import, scanning and display.
+- **Text:** Text Encryption and Multi-TSCR are now grouped within the same tab.
 - **Secret Generator:** independent main area, additional secret types including TSCR Key and Cryptographic Key, TSCR Estimator, and **Show QR / Show BarCode**.
-- **Multilingual support:** 35 supported languages, expanded resources and enhanced AI-assisted language/dictionary generation with validation and recovery.
+- **Multilingual support:** 35+ supported interface languages (including Serbian Latin and Cyrillic), Help v18, expanded resources and enhanced AI-assisted language/dictionary generation with validation and recovery.
 - **Platform-aware updates:** refined distribution/update workflows, plus numerous usability and security improvements.
 
 TSCR v3.0 is a foundation for the planned **TSCR Data & Secrets Security Ecosystem**.
@@ -62,7 +66,7 @@ The desktop application includes a dedicated app-interface layer for system tray
 | Area | Value |
 |---|---|
 | Product | TSCR – Top Secret Chrono Crypt |
-| Version | 3.0.0.0 |
+| Version | 3.0.0.3 |
 | Release status | Production Release |
 | Previous line | TimeCRYPT / ECCrypt – ErraticChronoCRYPT |
 | Product definition | Premium Hybrid Data, Secrets & Identity Security Platform |
@@ -87,8 +91,8 @@ The term **“Top Secret”** is used as a product name and security-profile des
 |---|---|---|---|
 | **Windows** | Desktop | x86_64 / ARM64 | Release binaries prepared; Microsoft Store listing may still carry v2.5 until updated |
 | **Linux** | Desktop | x86_64 / ARM64 | Release binaries prepared; ARM64 build verified, runtime validation pending |
-| **Android** | Mobile | ARM64-v8a | Signed APK/AAB builds prepared; Google Play publication/testing pending |
-| **macOS** | Desktop | x86_64 / Apple Silicon ARM64 | Experimental test-build workflow; publication and testing pending |
+| **Android** | Mobile | ARM64-v8a / ARMv7 | Signed release APKs; Google Play rollout is separate |
+| **macOS** | Desktop | x86_64 / Apple Silicon ARM64 | Production Release; macOS 14 Sonoma or later; Intel runtime tested in a VM, Apple Silicon physical-device validation not confirmed |
 | **iOS** | Mobile | ARM64 | Planned — not included in this release |
 
 **Availability is determined by the assets attached to the official release**, not by the target-platform list alone. Some platforms, stores and browser integrations will be published or updated successively.
@@ -97,7 +101,7 @@ The term **“Top Secret”** is used as a product name and security-profile des
 
 - **Windows/Linux:** individual executables and platform/architecture-specific ZIP packages containing the executable, `README.txt` and `LICENSE.txt`.
 - **Android:** signed APK for direct installation, plus an APK/README/LICENSE ZIP; the AAB is intended for Google Play distribution rather than manual installation.
-- **macOS:** separate Intel and Apple Silicon `.app` ZIP packages when the experimental builds have passed their build checks and are published.
+- **macOS:** separate production Intel and Apple Silicon ZIP packages containing `TSCR.app`, `README.txt` and `LICENSE.txt`.
 - **Browser Link:** separate ZIP packages for Chrome, Edge and Firefox, independent of future browser-store listings.
 
 **Official releases:** https://github.com/DMJV-Tech/TSCR-Releases/releases
@@ -148,12 +152,13 @@ The main TSCR capabilities are grouped below to provide a concise product overvi
 - controlled **ZIP → encrypt** workflow for folders,
 - three main protection profiles: **TSCR**, **TOP SECRET**, and **TSCR AES**,
 - full-Unicode TSCR encryption keys up to **64 characters / 2048 bits**,
-- **Multi-TSCR** for generating multiple independently encrypted versions of the same input,
+- **Text → Multi-TSCR** for generating multiple independently encrypted versions of the same input,
 - Hash/checksum and **Universal TSCR PackIt/UnpackIt** utilities for **ZIP, TAR, TAR.GZ, TAR.BZ2, and TAR.XZ** archives.
 
 ### Secrets & Authentication
 
 - **Trezor Tajni / Secret Vault** for structured local secret storage, including **Loyalty Card** entries with QR/barcode display,
+- **Loyalty Cards** as a dedicated area for managing and displaying cards stored in Secret Vault,
 - **Online Vault** support for encrypted server/database-backed backup and migration workflows,
 - **Authenticator** for TOTP/HOTP 2FA and Passkey/FIDO2/WebAuthn credentials,
 - **TSCR Browser Link** extensions for Chrome, Edge, and Firefox: approved login fill/save/update, Passkeys, TOTP, payment cards, and Secret Generator integration,
@@ -169,7 +174,7 @@ The main TSCR capabilities are grouped below to provide a concise product overvi
 - **Home** as the primary navigator on desktop and mobile interfaces,
 - refreshed interface, touch-friendly layouts and **zoom controls**,
 - shared desktop/mobile functional model,
-- multilingual GUI runtime with **35+ supported interface languages**; the current v3.0 NLF,
+- multilingual GUI runtime with **35+ supported interface languages** and Help v18,
 - **TSCR-AI language generation** workflow for additional interface languages and dictionaries,
 - desktop **TSCR Tray** and global/desktop shortcut integration,
 - auxiliary **SysPad** utility,
@@ -255,7 +260,21 @@ Secrets are stored in a local TSCR-protected vault, so even if an attacker obtai
 
 TSCR also includes **Online Vault** support as a server/database-backed backup and migration option for secrets. Its purpose is to extend Secret Vault workflows beyond local-only storage while preserving the core TSCR principle: secret payloads should be stored in encrypted form so that the secret itself is not available in an untrusted environment.
 
-A **Loyalty Card** entry can hold a card number/code or an imported/scanned QR/barcode image. On supported Android builds the camera can scan these codes; users can later display a saved code for scanning at checkout. This does not create a store membership.
+A **Loyalty Card** entry stores a card number or code value entered manually or read from a QR/barcode image. On supported Android builds the camera can also scan these codes. The same entries are available in the dedicated Loyalty Cards area.
+
+---
+
+## Loyalty Cards
+
+Open **Loyalty Cards** from Home, the Loyalty tab, or the corresponding menu/tray action. Cards are stored in Secret Vault, so changes made in either area apply to the same records. There is no separate card database.
+
+- Add, edit, delete, search and mark cards as favorites.
+- Choose a category: Loyalty Card (default), Shopping, Food & Drinks, Pharmacy, Fuel, Travel, or Other.
+- Enter the card name and number/code manually, import a QR/barcode image, or scan a code using the camera on supported Android devices.
+- Add optional tags and a note. QR content can be entered in a multiline field.
+- Tap or click a saved card name or code to display it for scanning.
+
+Loyalty Cards use the existing Secret Vault backup, import/export and Online Vault workflows. TSCR stores and displays existing card codes; it does not create store memberships.
 
 ---
 
@@ -289,7 +308,7 @@ Initial pairing requires approval in TSCR. Later connections are normally automa
 
 On supported Android versions, **CXF (Credential Exchange Format)** import is a separate system-mediated Passkey transfer workflow. It is **not** the same as HYBRID QR/Bluetooth sign-in, and availability depends on Android and the source credential manager.
 
-**Browser Link distribution:** v3.0.0 ZIP packages have been prepared for Chrome, Edge and Firefox. Their availability as release assets does **not** mean the extensions are already approved in browser stores or that every platform/transport has passed end-to-end testing.
+**Browser Link distribution:** separate packages for Chrome, Edge and Firefox; browser-store availability and package versions may differ. Chrome Browser Link v3.0.5 connectivity has been verified on macOS Intel in a VM. Further TOTP account matching and Vault/Authenticator linking refinements are planned for the extension v3.0.7 development cycle. TOTP authentication requires accurate system time.
 
 ---
 
@@ -321,13 +340,13 @@ Passphrase generation can use localized and multilingual dictionaries, including
 
 **Cryptographic Key** generates cryptographically random **128, 192, 256, or 512-bit** keys in **HEX**, **Base64**, or **URL-safe Base64** format.
 
-The **Show QR** and **Show BarCode** controls display supported generated values or manually entered text as scannable codes. Barcode availability depends on the content and the selected format; QR supports a wider range of text.
+The **Show QR** and **Show BarCode** controls display supported generated values or manually entered text as scannable codes. Barcode availability depends on the content and the selected format; QR supports a wider range of text. The shared QR display in Secret Generator, Secret Vault, Authenticator and Loyalty Cards offers a dotted TSCR-branded code with a standard **Square** option without the logo. The display can fall back to an unbranded or square code when needed for readability.
 
 ---
 
 ## Multilingual Runtime
 
-TSCR includes a multilingual interface system based on a local encrypted language file, database-backed support and fallback logic. The v3.0 release describes **35+ supported languages**; the current locked NLF contains **36 language objects**.
+TSCR includes a multilingual interface system based on a local encrypted language file, database-backed support and fallback logic. The v3.0.0.3 NLF contains **35+ supported interface languages**, including Serbian Latin and Cyrillic, with Help v18 and About v14.
 
 Supported language areas include:
 
@@ -363,13 +382,13 @@ These modules are primarily informational and diagnostic.
 
 TSCR includes a dedicated desktop app-interface layer and **TSCR Tray** workflow that make the application immediately available without interrupting the user's current work.
 
-With a single **F9** press, the user can show TSCR, protect a text, file, folder, or secret, press **F9** again to return TSCR to the system tray, and continue the previous task. Direct tray access to the main TSCR areas significantly improves speed, practicality, and everyday usability.
+Where global shortcuts are supported and active, with a single **F9** press, the user can show TSCR, protect a text, file, folder, or secret, press **F9** again to return TSCR to the system tray, and continue the previous task. Direct tray access to the main TSCR areas significantly improves speed, practicality, and everyday usability.
 
 Supported desktop-interface functions include:
 
 - system tray icon and tray menu,
 - quick show/hide access to the main TSCR window,
-- direct tray access to key TSCR areas such as Home, Text, Files/Folders, Secret Vault, Authenticator, Secret Generator, SysInfo, EnvInfo, and related tools,
+- direct tray access to key TSCR areas such as Home, Text, Files/Folders, Secret Vault, Authenticator, Secret Generator, Loyalty Cards, SysInfo, EnvInfo, and related tools,
 - safe exit handling from hidden/tray state,
 - Windows global shortcut support using **F9** and **Ctrl+F9**,
 - Linux/KDE/Wayland shortcut bridge support through D-Bus, `.desktop` launcher integration, and KGlobalAccel setup,
@@ -380,13 +399,15 @@ On Windows, **F9** and **Ctrl+F9** are intended as quick show/hide shortcuts. So
 
 On Linux/KDE/Wayland, TSCR can use a D-Bus + `.desktop` + KGlobalAccel setup for global shortcuts, including **F9** and **Alt+F9** where available and correctly registered. Depending on the desktop session and shortcut registration state, a manual KDE shortcut setup, logout, or session restart may be required before the shortcut becomes active. On other Linux desktop environments, tray access remains available, while shortcut behaviour may fall back to internal Qt shortcuts when TSCR is focused.
 
+On macOS, native global shortcut support is not active in this release; the application uses its internal Qt shortcut fallback.
+
 SysPad is an auxiliary desktop utility intended for quick plain/encrypted text handling. It is not a replacement for the main Text tab or Secret Vault workflow.
 
 ---
 
 ## License and Activation
 
-TSCR v3.0.0.0 includes a complete production purchase and licensing workflow with support for **PRO-03**, **PRO-06**, **PRO-12**, **PRO-24**, and **LEGACY** license plans.
+TSCR v3.0.0.3 includes a complete production purchase and licensing workflow with support for **PRO-03**, **PRO-06**, **PRO-12**, **PRO-24**, and **LEGACY** license plans.
 
 The workflow covers plan selection, purchase-ID generation, secure checkout, payment-status tracking, activation, email delivery/records, local license finalization, and controlled synchronization with TSCR services.
 
@@ -467,24 +488,24 @@ Install TSCR directly through Microsoft Store. Microsoft Store provides the trus
 
 ### Android — Google Play / Official APK
 
-**Google Play is the preferred installation and update channel once the TSCR listing is available.** Until then, or for direct distribution, use the **official signed ARM64 APK** in the TSCR GitHub Release. The direct APK has the same intended application functionality as the Play-distributed build; packaging and update delivery differ.
+**Google Play is the preferred installation and update channel once the TSCR listing is available.** Until then, or for direct distribution, use the **official signed APK matching the device architecture (ARM64 or ARMv7)** in the TSCR GitHub Release. The direct APK has the same intended application functionality as the Play-distributed build; packaging and update delivery differ.
 
-1. Download the signed Android ARM64 APK, either directly or from the release ZIP containing the APK, README and LICENSE.
-2. Open the APK on an ARM64 Android device and permit installation from the selected source if Android requests it.
+1. Download the signed Android APK matching your device architecture, either directly or from the release ZIP containing the APK, README and LICENSE.
+2. Open the APK on a compatible Android device and permit installation from the selected source if Android requests it.
 3. Install and open TSCR; follow first-run and security instructions.
 4. Install future updates from a compatible signing source. Android generally requires the same package identity and compatible signing credentials for in-place updates.
 
 The **AAB** is a Google Play submission package, **not** an APK for direct installation. The Play listing/testing process is separate from GitHub availability. The iOS app is planned and is **not** included in this release.
 
-### macOS — Experimental TEST Builds (Intel / Apple Silicon)
+### macOS — Production Release (Intel / Apple Silicon)
 
-When published, the macOS test ZIP packages contain separate `TSCR.app` builds for Intel x86_64 and Apple Silicon ARM64. These are **experimental**, not yet fully validated macOS production builds; check the release assets before assuming they are available.
+The macOS production ZIP packages contain separate `TSCR.app` builds for Intel x86_64 and Apple Silicon ARM64. Download the package matching your Mac architecture from the official release assets. Intel startup, Secret Vault, Browser Link connectivity and TOTP authentication have been verified in a macOS VM; physical Apple Silicon runtime validation is not confirmed.
 
 1. Download and extract the ZIP matching your Mac architecture.
-2. Open `TSCR.app`.
+2. Move `TSCR.app` to Applications and open it.
 3. If blocked by Gatekeeper, review the warning and, if you trust the package, use **System Settings → Privacy & Security → Open Anyway** when offered.
 
-The test bundles are not Apple Developer ID signed/notarized. **Do not disable Gatekeeper globally.** For useful testing feedback, include the Mac model, macOS version, startup behaviour and any error details.
+The production bundles are not Apple Developer ID signed/notarized. **Do not disable Gatekeeper globally.** For support, include the Mac model, macOS version, startup behaviour and any error details.
 
 ### Browser Link — Chrome, Edge, Firefox
 
@@ -493,14 +514,17 @@ Browser Link is distributed separately from the main desktop application. Use of
 - **Chrome / Edge (developer installation):** extract the browser-specific ZIP, open the browser's Extensions page, enable Developer mode and use **Load unpacked** on the extracted extension directory containing `manifest.json`.
 - **Firefox (development/test):** use **`about:debugging` → This Firefox → Load Temporary Add-on** and select the extracted extension's `manifest.json`. Temporary add-ons normally disappear when Firefox restarts. Store-approved, permanently installable packages will follow the applicable browser publication process.
 
-Start desktop TSCR, then approve the browser profile on the first connection. Approved profiles normally reconnect while authorization remains valid; manual Connect/Disconnect is also available. Chrome, Edge and Firefox ZIP packages are prepared as version **3.0.0**; store approval and platform compatibility remain distinct from ZIP availability.
+Start desktop TSCR, then approve the browser profile on the first connection. Approved profiles normally reconnect while authorization remains valid; manual Connect/Disconnect is also available. Check the version and availability of each Chrome, Edge and Firefox package or store listing separately; platform compatibility remains distinct from package availability.
 
 ### Updates & Distribution
 
 - **Windows:** Microsoft Store updates for Store installations; TSCR's official release/update channel for standalone packages.
-- **Linux:** TSCR official release/update channel for desktop distributions.
-- **Android:** Google Play updates once available; official signed APK releases as the direct-download alternative.
-- **macOS/browser extensions:** follow the publication channel and testing status of the individual package.
+- **Linux:** TSCR official release/update channel for standalone distributions; Snap publication/update is planned separately.
+- **Android:** Google Play is the default update destination; an explicitly supplied protected update URL can direct users to another distribution source. Official signed APKs remain available for direct installation once published.
+- **macOS:** official architecture-specific production ZIP packages and TSCR standalone update workflow.
+- **Browser extensions:** follow the corresponding browser-store or official package distribution channel.
+
+After Microsoft Store and Snap publication, Homebrew and/or another suitable macOS distribution channel will be pursued. These channels are planned, not announced as available.
 
 Use only links supplied by the official TSCR website, Stores or [TSCR-Releases](https://github.com/DMJV-Tech/TSCR-Releases/releases).
 
@@ -510,14 +534,14 @@ Use only links supplied by the official TSCR website, Stores or [TSCR-Releases](
 
 ### Home Navigation & Zoom
 
-1. Use **Home** as the starting point for Text, Files/Folders, Secret Vault, Authenticator, Secret Generator, SysInfo and EnvInfo.
+1. Use **Home** as the starting point for Text, Files/Folders, Secret Vault, Authenticator, Secret Generator, Loyalty Cards, SysInfo and EnvInfo.
 2. Select a Home tile or the corresponding menu/tray action to open that area.
 3. Use supported **zoom** gestures/controls to improve readability, particularly on mobile; availability depends on the view and device.
 4. On supported mobile screens, the TSCR logo and TOP SECRET stamp return to **Home**.
 
 ### Encrypting Text
 
-1. Open **Text**.
+1. Open **Text → Text Encryption**.
 2. Enter the text you want to encrypt.
 3. Select the encryption profile.
 4. Click **Encrypt**.
@@ -525,10 +549,14 @@ Use only links supplied by the official TSCR website, Stores or [TSCR-Releases](
 
 ### Decrypting Text
 
-1. Open **Text**.
+1. Open **Text → Text Encryption**.
 2. Enter the encrypted text.
 3. Make sure the correct key is active.
 4. Click **Decrypt**.
+
+### Using Multi-TSCR
+
+Open **Text → Multi-TSCR** to generate multiple independently encrypted versions of the same input.
 
 ### Encrypting Files/Folders
 
@@ -557,6 +585,14 @@ PackIt/UnpackIt are general-purpose archive utilities, **not encryption**. TSCR 
 3. Use Secret Generator when you need a new strong value.
 4. Keep backups/export files protected.
 5. For loyalty cards, save a supported QR/barcode or card number and use the display function when it is needed.
+
+### Working with Loyalty Cards
+
+1. Open **Loyalty Cards** and select **+ NEW**.
+2. Select a category and enter a card name.
+3. Enter the code manually, import a QR/barcode image, or scan it on Android.
+4. Select the code type if necessary, then save the card.
+5. Select the saved card name or code to display it for scanning. For QR codes, use **Square** if the standard square format is needed.
 
 ### Working with Authenticator
 
@@ -695,14 +731,18 @@ Today, TSCR is developed as a standalone proprietary security product focused on
 
 | Component | Version |
 |---|---|
-| TSCR | 3.0.0.0 |
-| Engine | 3.0.0.0 |
-| GUI | 3.0.0.0 |
+| TSCR | 3.0.0.3 |
+| Engine | 3.0.0.3 |
+| GUI | 3.0.0.3 |
+| Help | 18 |
+| About | 14 |
 
 Release: **Production Release**
-Release date: **2026-09-28** (project version date; publication of individual v3.0 assets may follow separately)
+Original v3.0 project version date: **2026-09-28**. Publication dates for individual updates and assets are listed in the official releases.
 
-Documentation updated: **2026-10-29**
+Desktop development environment: **PySide6 / Qt 6.12.1**; Android: **PySide6 / Qt 6.11.2**. Production build availability and runtime validation are platform-specific; see the platform table above.
+
+Documentation updated: **2026-12-04**
 
 ---
 
